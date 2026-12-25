@@ -12,13 +12,9 @@
 | Repository | What it is |
 |---|---|
 | [laboratory](https://github.com/cybericebox/laboratory) | Isolated training networks on Kubernetes: devices, VPN, browser access, checks |
-| [backend](https://github.com/cybericebox/backend) | The platform backend: users, events, tasks, the catalog |
-| [id-frontend](https://github.com/cybericebox/id-frontend) | Sign-in, registration and account settings |
-| [admin-frontend](https://github.com/cybericebox/admin-frontend) | The platform panel |
-| [exercises-frontend](https://github.com/cybericebox/exercises-frontend) | The task catalog |
-| [event-frontend](https://github.com/cybericebox/event-frontend) | The event site: public pages, the participant area, the event panel |
+| [platform](https://github.com/cybericebox/platform) | The platform: [`backend`](https://github.com/cybericebox/platform/tree/develop/backend) (users, events, tasks, the catalog), [`id`](https://github.com/cybericebox/platform/tree/develop/id) (sign-in, registration and account settings), [`admin`](https://github.com/cybericebox/platform/tree/develop/admin) (the platform panel), [`exercises`](https://github.com/cybericebox/platform/tree/develop/exercises) (the task catalog), [`event`](https://github.com/cybericebox/platform/tree/develop/event) (the event site: public pages, the participant area, the event panel) |
 | [main-frontend](https://github.com/cybericebox/main-frontend) | The landing site, cybericebox.com |
 | [test-exercises](https://github.com/cybericebox/test-exercises) | Example tasks, ready to import |
 | [docs](https://github.com/cybericebox/docs) | The source of the documentation site |
 
-If you are not sure, open the issue in `backend` (platform) or `laboratory` (labs and networks); the maintainers will move it.
+If you are not sure, open the issue in `platform` (platform) or `laboratory` (labs and networks); the maintainers will move it.
