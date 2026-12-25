@@ -1,17 +1,20 @@
 # Cyber ICE Box
 
-A cyber range for training and CTF competitions.
+A cyber range for cybersecurity training and competitions.
 The code is open, so you can run it on your own servers.
 
 ## What it gives you
 
-- **A separate lab for every task.** Each task runs in its own isolated network with its own hosts, switches and
-  routers. In a competition it is a network to attack; in a class it is a server to set up.
-- **Two ways into a lab.** A one-click WireGuard profile, or a single host right in the browser: its web page or its console.
-- **Automatic checking.** Simple tasks are verified with a flag. Training tasks are checked step by step, with no
-  flags and no scoreboard.
-- **Events you run yourself.** Format, registration, tasks from the catalog, pages, a live scoreboard and a live screen for the venue.
-- **Fair play.** Flags are checked on the server, and the organizer sees every attempt.
+- **A separate lab for every task.** An isolated L2/L3 network with vulnerable hosts: containers and virtual machines.
+  In a competition it is a network to attack; in a class it is a server to set up.
+- **Two ways into a lab.** A one-click WireGuard profile, or a single host right in the browser: a web page, a console
+  or the desktop (VNC).
+- **Competitions.** Jeopardy format, solo or in teams: participants find flags and compete on a live scoreboard.
+- **Training.** A task can be split into steps, and every step is checked automatically.
+- **Events you run yourself.** You prepare the tasks in the built-in editor and set up registration, pages and a live
+  screen for the venue.
+- **Fair play.** Flags are checked on the server, and the labs are isolated from one another. The organizer sees every
+  attempt and can annul a solution.
 
 ## Repositories
 
