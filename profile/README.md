@@ -31,5 +31,4 @@ The code is open, so you can run it on your own servers.
 
 ---
 
-Supported by the V. V. Popovskyy Department of Infocommunication Engineering, Kharkiv National University of Radio
-Electronics. Licensed under Apache-2.0.
+Licensed under Apache-2.0.
