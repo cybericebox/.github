@@ -1,16 +1,16 @@
 # Cyber ICE Box
 
-A cyber range for training and CTF competitions: auto-checked challenges, isolated labs and a live scoreboard in one place.
+A cyber range for training and CTF competitions: auto-checked tasks, isolated labs and a live scoreboard in one place.
 The code is open, so you can run it on your own servers.
 
 ## What it gives you
 
-- **A separate lab for every challenge.** Each challenge runs in its own isolated network with its own hosts, switches and
+- **A separate lab for every task.** Each task runs in its own isolated network with its own hosts, switches and
   routers. In a competition it is a network to attack; in a class it is a server to set up.
 - **Two ways into a lab.** A one-click WireGuard profile, or a single host right in the browser: its web page or its console.
-- **Automatic checking.** Simple challenges are verified with a flag. Training challenges are checked step by step, with no
+- **Automatic checking.** Simple tasks are verified with a flag. Training tasks are checked step by step, with no
   flags and no scoreboard.
-- **Events you run yourself.** Format, registration, challenges from the catalog, pages and a live screen for the venue.
+- **Events you run yourself.** Format, registration, tasks from the catalog, pages and a live screen for the venue.
 - **Fair play.** Flags are checked on the server, labs are isolated from each other, and the organizer sees every attempt.
 
 ## Repositories
@@ -27,11 +27,7 @@ Cyber ICE Box is two products. The laboratory works on its own. The platform r
 
 | Repository | What it is |
 |---|---|
-| [backend](https://github.com/cybericebox/backend) | The backend: users, events, tasks, the catalog |
-| [id-frontend](https://github.com/cybericebox/id-frontend) | Sign-in, registration and account settings |
-| [admin-frontend](https://github.com/cybericebox/admin-frontend) | The platform panel |
-| [exercises-frontend](https://github.com/cybericebox/exercises-frontend) | The task catalog |
-| [event-frontend](https://github.com/cybericebox/event-frontend) | The event site: public pages, the participant area, the event panel |
+| [platform](https://github.com/cybericebox/platform) | The whole platform in one repository: the API server for users, events and tasks ([backend](https://github.com/cybericebox/platform/tree/develop/backend)) and four sites for [sign-in](https://github.com/cybericebox/platform/tree/develop/id), [administration](https://github.com/cybericebox/platform/tree/develop/admin), the [task catalog](https://github.com/cybericebox/platform/tree/develop/exercises) and [events](https://github.com/cybericebox/platform/tree/develop/event) |
 
 ### Tasks and documentation
 

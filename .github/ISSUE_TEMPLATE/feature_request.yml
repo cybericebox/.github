@@ -14,11 +14,11 @@ body:
       description: What the change is for. If you file this in a repository, choose that repository.
       options:
         - Laboratory (isolated networks, VPN, browser access)
-        - Platform backend
-        - Sign-in and account (id-frontend)
-        - Platform panel (admin-frontend)
-        - Task catalog (exercises-frontend)
-        - Event site (event-frontend)
+        - Platform backend (platform, backend folder)
+        - Sign-in and account (platform, id folder)
+        - Platform panel (platform, admin folder)
+        - Task catalog (platform, exercises folder)
+        - Event site (platform, event folder)
         - Landing site (main-frontend)
         - Example tasks (test-exercises)
         - Documentation
