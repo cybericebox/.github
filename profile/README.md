@@ -1,6 +1,6 @@
 # Cyber ICE Box
 
-A cyber range for cybersecurity training and competitions.
+Cyber range for cybersecurity training and competitions.
 The code is open, so you can run it on your own servers.
 
 ## What it gives you
